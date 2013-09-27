@@ -1,3 +1,3 @@
-* Meeting 1
-   * Agenda
-   * [[Meeting Notes]]
+* Meeting 1 - Date
+  * Agenda
+  * [[Meeting Notes]]
