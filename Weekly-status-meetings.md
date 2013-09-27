@@ -1,3 +1,3 @@
 * Meeting 1 - Date
-  * Agenda
-  * [[Meeting Notes]]
+  * [Agenda](https://internet-taskforce.etherpad.mozilla.org/2)
+  * [[Meeting Minutes]]
